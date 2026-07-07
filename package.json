@@ -1,0 +1,10 @@
+{
+  "name": "data-pipeline",
+  "version": "1.0.0",
+  "description": "Analytics data pipeline for acme-bank",
+  "main": "src/pipeline.py",
+  "scripts": {
+    "backfill": "python src/pipeline.py backfill",
+    "run": "python src/pipeline.py run"
+  }
+}
